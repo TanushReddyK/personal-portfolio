@@ -1,0 +1,33 @@
+
+tanush-portfolio/
+│
+├── public/
+│   ├── images/
+│   │   ├── profile.png
+│   │   ├── projects/
+│   │   └── certificates/
+│   ├── resume.pdf
+│   └── favicon.ico
+│
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   └── globals.css
+│   │
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── About.tsx
+│   │   ├── Experience.tsx
+│   │   ├── Skills.tsx
+│   │   ├── Projects.tsx
+│   │   ├── Contact.tsx
+│   │   └── Footer.tsx
+│   │
+│   └── data/
+│       ├── projects.ts
+│       ├── skills.ts
+│       └── experience.ts
+│
+└── package.json
